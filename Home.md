@@ -3,12 +3,10 @@
 ## Fixed error with GOPATH in a workspace
 
 _If go env is **GOPATH="/var/lib/jenkins/go"** then just create temp folder on path and later remove. App will be in workspace bin folder_
-_sh "rm -rf /var/lib/jenkins/go/src/images-api"_
-_sh "mkdir /var/lib/jenkins/go/src/images-api"_
-_sh "cp -r * /var/lib/jenkins/go/src/images-api"_
-_sh "go env"_
-
-_sh "go env"_
+1. _sh "rm -rf /var/lib/jenkins/go/src/images-api"_
+1. _sh "mkdir /var/lib/jenkins/go/src/images-api"_
+1. _sh "cp -r * /var/lib/jenkins/go/src/images-api"_
+1. _sh "go env"_
 
 **_Error message_**
 

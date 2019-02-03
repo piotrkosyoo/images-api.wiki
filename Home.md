@@ -3,6 +3,9 @@
 ## Fixed error with GOPATH in a workspace
 
 _If go env is **GOPATH="/var/lib/jenkins/go"** then just create temp folder on path and later remove. App will be in workspace bin folder_
+
+We need copy code from /var/lib/jenkins/workspace/ to  /var/lib/jenkins/go/src/images-api to fix problem with missing deependency for golang and lib if you using many packages.
+
 1. _sh "rm -rf /var/lib/jenkins/go/src/images-api"_
 1. _sh "mkdir /var/lib/jenkins/go/src/images-api"_
 1. _sh "cp -r * /var/lib/jenkins/go/src/images-api"_
